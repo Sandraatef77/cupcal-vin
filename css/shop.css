@@ -1,0 +1,87 @@
+.shop {
+    padding: 20px;
+    gap: 25px;
+    justify-content: space-around;
+    margin: 30px 0;
+    display: flex;
+}
+
+.sidebar {
+
+    box-shadow: 5px 5px 10px 10px var(--pink-background-nav);
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.line {
+    position: relative;
+
+}
+
+.line::after {
+    border-bottom: 1px solid gray;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    content: "";
+    display: flex;
+    width: 100%;
+
+}
+
+.sidebar h3 {
+    padding: 10px 5px;
+}
+
+.sidebar .checkbox-container {
+    padding-left: 10px;
+    gap: 5px
+}
+
+.item-cards {
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.item-card {
+    gap: 5px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px 5px var(--pink-background-nav);
+    flex-basis: calc(30% - 20px);
+    padding: 10px;
+}
+
+.img-item {
+    object-fit: contain;
+    width: 200px;
+    height: 200px;
+    padding: 0;
+}
+
+.item-card .cart-btn {
+    background-color: var(--fusia-color);
+    color: var(--background-card);
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    gap: 5px;
+    display: inline-flex;
+    cursor: pointer;
+    transition: .3s all ease-in-out;
+}
+
+.item-card .cart-btn:hover {
+    transform: scale(1.1);
+}
+
+.gift {
+    display: flex;
+    gap: 5px;
+}
+
+.gift i {
+    color: var(--fusia-color)
+}

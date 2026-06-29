@@ -1,0 +1,89 @@
+.about {
+    margin: 20px 0;
+    gap: 20px;
+
+}
+
+.our-story {
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.content {
+    gap: 15px;
+    flex-basis: calc(40% - 20px);
+
+}
+
+.content h1,
+.content h2 {
+    color: var(--h1-color);
+}
+
+
+
+.img-container-about {
+    width: 500px;
+    height: 500px;
+}
+
+.img-about {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.title {
+    color: var(--h1-color);
+    padding-bottom: 10px;
+}
+
+.img-card-about {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.media {
+    padding: 10px;
+}
+
+.cards-about {
+    gap: 10px;
+    padding: 10px;
+}
+
+.card-about {
+    border-radius: 10px;
+    gap: 5px;
+    padding: 10px;
+    background-color: var(--background-beige);
+}
+
+.card-about i {
+    color: var(--fusia-color);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.customers-opinions {
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.customer-opinion {
+    gap: 5px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--background-beige);
+    flex-basis: calc(20% - 20px);
+}
+
+.stars {
+    color: var(--fusia-color);
+}

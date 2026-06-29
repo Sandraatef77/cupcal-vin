@@ -1,0 +1,45 @@
+.services {
+    padding: 40px 10px;
+    position: relative;
+    gap: 20px;
+}
+
+.icon-cart {
+    position: absolute;
+    right: 0;
+    top: 5%;
+    content: "";
+    box-shadow: 5px 5px 10px 5px var(--pink-background-nav);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+.icon-cart i {
+    color: var(--fusia-color);
+    font-size: 20px;
+}
+
+.services-cards {
+    gap: 25px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.services-card {
+    gap: 5px;
+    box-shadow: 5px 5px 10px 5px var(--pink-background-nav);
+    padding: 10px;
+    align-items: center;
+    flex-basis: calc(25% - 20px);
+}
+
+.services-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    flex-shrink: 0;
+}

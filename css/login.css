@@ -1,0 +1,65 @@
+.login-form {
+    padding: 40px 20px;
+    box-shadow: 5px 5px 10px 10px var(--pink-background-nav);
+    gap: 15px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-container i {
+    color: var(--fusia-color);
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: .1s all ease-in-out;
+}
+
+.input {
+    background-color: var(--pink-background-nav);
+    border-radius: 20px;
+    padding: 10px 40px;
+    border: none;
+    outline: none;
+
+}
+
+.input:not(:placeholder-shown)~i {
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+
+.btn-login {
+    background-color: var(--fusia-color);
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    display: inline-flex;
+    transition: .3s all ease-in-out;
+    cursor: pointer;
+    gap: 3px;
+}
+
+.btn-login:hover {
+    transform: scale(1.1);
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+    display: inline-flex;
+    transition: .3s all ease-in-out;
+}
+
+.link:hover {
+    transform: scale(1.1);
+    color: var(--fusia-color);
+}

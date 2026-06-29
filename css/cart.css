@@ -1,0 +1,166 @@
+.cart {
+    padding: 20px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr auto;
+    display: grid;
+}
+
+.cart h1 {
+    margin-bottom: 20px 0;
+    grid-column: 2;
+    /* display: flex; */
+    /* justify-self: center;
+    align-self: center; */
+    grid-row: 1;
+    color: var(--h1-color);
+
+}
+
+.cart-items {
+    grid-column: 1/4;
+    grid-row: 2/4;
+}
+
+.cart-table {
+    padding: 10px;
+    width: 100%;
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+.cart-table thead,
+.cart-table tbody {
+    width: 100%;
+    display: block;
+}
+
+.cart-table thead {
+    margin-bottom: 20px;
+}
+
+.cart-table thead tr {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.cart-table th {
+    flex: 1;
+    text-align: left;
+    padding: 15px;
+}
+
+.cart-table thead th:first-child {
+    flex: 2;
+}
+
+.row-container {
+    background-color: var(--background-card);
+    box-shadow: 3px 3px 5px 5px var(--pink-background-nav);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.row-container td {
+    padding: 15px;
+
+    flex: 1;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.row-container td:first-child {
+    gap: 10px;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.row-container td:first-child {
+    flex: 2;
+    text-align: left;
+    display: flex;
+}
+
+
+.img-cart {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.countine-shopping {
+    grid-column: 2;
+    grid-row: 4/5;
+    display: inline-flex;
+    transition: .5s all ease-in-out;
+    text-decoration: none;
+    color: var(--fusia-color);
+    background-color: var(--background-card);
+    color: var(--fusia-color);
+    border: 1px solid var(--fusia-color);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    width: fit-content;
+}
+
+.sidebar {
+    grid-column: 4/5;
+    grid-row: 2/4;
+    background-color: var(--background-card);
+    box-shadow: 5px 5px 10px 5px var(--pink-background-nav);
+    border-radius: 10px;
+    padding: 10px;
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+
+}
+
+.sidebar-info div {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.sidebar-info {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-info div:last-child {
+    border-bottom: 1px solid gray;
+    padding-bottom: 5px;
+}
+
+.sidebar h3 {
+    padding: 10px;
+}
+
+.checkout {
+    background-color: var(--fusia-color);
+    color: var(--background-card);
+    border-radius: 10px;
+    padding: 10px;
+    text-decoration: none;
+    display: inline-flex;
+    transition: .5s all ease-in-out;
+    width: fit-content;
+
+}
+
+.checkout:hover,
+.countine-shopping:hover {
+    transform: scale(1.1);
+}

@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+:root {
+    --fusia-color: #F37189;
+    --pink-background-nav: #FFEBEE;
+    --h1-color: #4A2311;
+    --p-color: #707070;
+    --background-beige: #FFF5F1;
+    --background-card: #FFFFFF;
+}
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.header {
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: 0;
+
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+
+.wave {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 150px;
+    z-index: 1;
+    line-height: 0;
+}
+
+.wave path,
+.wave {
+    display: block;
+}
+
+.logo {
+    align-items: center;
+    gap: 10px;
+}
+
+.logo i {
+    color: var(--fusia-color);
+}
+
+.logo-container span:last-of-type {
+    color: var(--fusia-color);
+    font-family: "Intel One Mono", monospace;
+}
+
+.nav {
+    gap: 20px;
+    align-items: center;
+}
+
+.nav ul {
+    list-style: none;
+    gap: 15px;
+
+}
+
+.nav ul li a,
+.create-account {
+    text-decoration: none;
+    color: black;
+    transition: .4s all ease-in-out;
+    font-size: 18px;
+}
+
+.create-account {
+    background-color: var(--fusia-color);
+    border-radius: 10px;
+    padding: 10px;
+
+}
+
+.create-account:hover,
+.btn:hover,
+.custom-order a:hover {
+    transform: scale(1.1);
+    display: inline-flex;
+}
+
+.nav ul li a:last-child {
+    gap: 5px;
+}
+
+.nav ul li a:hover {
+    color: var(--fusia-color);
+    border-bottom: 1px solid var(--fusia-color);
+    transform: scale(1.2);
+    display: inline-flex;
+}
+
+
+.footer {
+    z-index: 100;
+    position: relative;
+    padding-top: 50px;
+    font-size: 18px;
+}
+
+.footer-content {
+    z-index: 5;
+    position: relative;
+    gap: 20px;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+.wave-footer {
+    z-index: 1;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.sites {
+    display: flex;
+    gap: 10px;
+}
+
+.instagram-icon,
+.facebook-icon,
+.tictok-icon {
+    text-decoration: none;
+    transition: .3s all ease-in-out;
+}
+
+.instagram-icon:hover,
+.facebook-icon:hover,
+.tictok-icon:hover {
+    transform: scale(1.4);
+}
+
+.instagram-icon {
+    color: rgb(144, 68, 130);
+}
+
+
+.facebook-icon {
+    color: rgb(56, 56, 210);
+}
+
+.tiktok-icon {
+    color: black;
+}
+
+
+.checkbox-container {
+    gap: 5px;
+    font-size: 15px;
+
+}
+
+.checkbox {
+    color: var(--fusia-color);
+    padding: 2px;
+    box-sizing: content-box;
+    border-radius: 5px;
+    appearance: none;
+    width: 10px;
+    height: 10px;
+    border: 1px solid var(--fusia-color);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.checkbox:checked {
+    background-color: var(--fusia-color);
+    background-clip: content-box;
+    border-radius: 5px;
+}
